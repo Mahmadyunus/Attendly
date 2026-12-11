@@ -1,4 +1,4 @@
-# ScanClass (Attendly)
+# ScanClass 
 
 Face and voice powered attendance system, built with Streamlit and Supabase.
 
